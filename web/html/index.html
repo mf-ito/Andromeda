@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>Go/MySQL/Nginx Docker Compose Example</title>
+    <style>
+        body { font-family: sans-serif; margin: 50px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        a { display: block; margin: 10px 0; padding: 10px; border: 1px solid #ccc; text-decoration: none; color: #333; }
+        a:hover { background-color: #f0f0f0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 サービス疎通確認ページ (Web Server)</h1>
+        <p>このページは Nginx (Web Server) から配信されています。</p>
+
+        <h2>API サーバー (Golang:8080) への疎通テスト</h2>
+        <p>Nginxのプロキシ経由でAPIサーバーのエンドポイントを呼び出します。</p>
+        
+        <a href="/api/health" target="_blank">✅ API Health Check (API Server へ疎通確認)</a>
+        <a href="/api/db-check" target="_blank">💾 DB Connection Check (API -> DB へ疎通確認)</a>
+
+        <h3>新規作成エンドポイントの確認 (Nginx経由)</h3>
+        <a href="/api/one" target="_blank">1. Endpoint /api/one</a>
+        <a href="/api/two" target="_blank">2. Endpoint /api/two</a>
+        <a href="/api/three" target="_blank">3. Endpoint /api/three</a>
+        <a href="/api/four" target="_blank">4. Endpoint /api/four</a>
+        <a href="/api/five" target="_blank">5. Endpoint /api/five</a>
+        <a href="/api/user" target="_blank">6. Endpoint /api/user (New)</a>
+
+        <hr>
+        <p>APIサーバーに直接アクセス: <a href="http://localhost:8080/api/five" target="_blank">http://localhost:8080/api/five</a></p>
+    </div>
+</body>
+</html>

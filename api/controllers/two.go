@@ -1,0 +1,15 @@
+package controllers
+
+import (
+	"net/http"
+
+	"github.com/labstack/echo/v4"
+)
+
+// HandleOne は /one エンドポイントを処理するコントローラー
+func HandleTwo(c echo.Context) error {
+	return c.JSON(http.StatusOK, map[string]string{
+		"endpoint": "/two",
+		"message":  "Endpoint two is responding!",
+	})
+}
